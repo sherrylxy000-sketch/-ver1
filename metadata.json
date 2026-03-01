@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Voice Companion",
+  "description": "A real-time voice-interactive AI companion with multilingual support and conversation summaries.",
+  "requestFramePermissions": ["microphone"]
+}
